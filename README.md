@@ -309,7 +309,6 @@ This project demonstrates practical implementation of:
 
 **Samar Preet Singh**
 
-Developed as part of Krish Naik's Machine Learning Bootcamp.
 
 ## ⭐ Acknowledgements
 
